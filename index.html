@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<title>Aaditya Acharya</title>
+</head>
+<body>
+	<header>
+		<video autoplay loop muted id="videoBackground">
+			<source src="https://www.pexels.com/download/video/1851190/" type="video/mp4">
+		</video>
+		<p class="logo">Portfolio</p>
+		<nav>
+			<div class="menuToggle" id="menuToggle">
+        		☰
+    		</div>
+    		<div class="navLinks" id="navLinks">
+				<a href="#about">About</a>
+				<a href="#skills">Skills</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section id="nameContainer">
+			<div class="detail">
+			<h3>Hi, </h3>
+			<p class="details">I am </p>
+			<p class="aaditya">Aaditya Acharya.</p>
+			</div>
+			<img src="images/image.png" class="image">
+		</section>
+		<section id="about">
+			<h2>About</h2>
+			<p class="describe">Me Aaditya Acharya student of Herald college who is eager to learn and explore the new things.</p>
+		</section>
+		<section id="skills">
+    		<h2>Skills</h2>
+    		<div class="skills-container">
+
+        		<div class="skill-card">
+            		<p>HTML</p>
+        		</div>
+
+        		<div class="skill-card">
+            		<p>CSS</p>
+        		</div>
+
+        		<div class="skill-card">
+            		<p>JavaScript</p>
+        		</div>
+
+        		<div class="skill-card">
+            		<p>Python</p>
+        		</div>
+
+        		<div class="skill-card">
+            		<p>React</p>
+        		</div>
+
+    		</div>
+		</section>
+
+		<section id="projects">
+    		<h2>Projects</h2>
+    		<p class="describe">Here are some of the projects that I have made</p>
+
+    		<div class="projects-grid">
+
+        		<div class="project-card">
+            		<img src="images/project.png" alt="To Do List Project" class="projectImage">
+            		<h3>To-Do List</h3>
+            		<p>I made a to-do list application in which we can create, read, update, and delete tasks.</p>
+        		</div>
+
+        		<div class="project-card">
+            		<img src="images/weather.png" alt="Weather App" class="projectImage">
+            		<h3>Weather Application</h3>
+            		<p>I made a weather application that shows real-time weather conditions.</p>
+        		</div>
+
+    		</div>
+		</section>
+
+		<section id="contact">
+			<h2>Contact</h2>
+			<div id="formMessage"></div>
+			<form  id="contactForm">
+				<label for="name">Name</label>
+				<input type="text" id="name" name="name">
+				<label for="email">Email</label>
+				<input type="email" id="email" name="email">
+				<label>Message</label>
+				<textarea id="message"></textarea>
+				<button>Submit</button>
+			</form>
+		</section>
+	</main>
+	<footer>
+		<p>2025 Aaditya Acharya.</p>
+	</footer>
+	<script src="script/script.js"></script>
+</body>
+</html>
